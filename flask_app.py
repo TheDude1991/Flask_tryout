@@ -6,4 +6,4 @@ if __name__ == "__main__":
 
 @app.route("/")
 def home():
-    return "<p>Hello world!</P>"
+    return "<p>Dit is de tekst die ik gekozen heb!</p>"
